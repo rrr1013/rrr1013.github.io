@@ -116,9 +116,16 @@ a:focus-visible {
 
 .intro-details {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: 10.5rem minmax(0, 1fr) minmax(0, 1.35fr);
   gap: 1.5rem 3rem;
+  align-items: start;
   margin-top: 2rem;
+}
+
+.portrait {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
 }
 
 .intro-copy p + p {
@@ -239,6 +246,10 @@ a[href^="mailto:"] {
   .intro-details {
     gap: 0.85rem;
     margin-top: 1.5rem;
+  }
+
+  .portrait {
+    width: min(15rem, 75%);
   }
 
   .dated-entries > li {
